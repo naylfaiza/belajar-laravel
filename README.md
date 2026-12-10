@@ -2,8 +2,8 @@
 
 Aplikasi web berbasis Laravel yang dilengkapi fitur autentikasi (registrasi, login, logout) serta pembatasan hak akses pengguna berdasarkan role (otorisasi).
 
-- **Nama:** Nama Lengkap Kamu
-- **NIM:** NIM Kamu
+- **Nama:** Nayla Faiza Thoril
+- **NIM:** 231011403360
 
 ## Cara Menjalankan Proyek
 1. Jalankan perintah `composer install` di terminal
